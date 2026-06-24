@@ -125,7 +125,7 @@ Invalid input displays an alert dialog.
 ---
 
 # Project Structure
-
+``` text
 Project/
 │
 ├── pom.xml
@@ -147,7 +147,7 @@ Project/
 ├── target/
 │
 └── README.md
-
+```
 ---
 
 # Maven Dependencies
